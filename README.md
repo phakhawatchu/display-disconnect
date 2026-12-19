@@ -2,6 +2,21 @@
 
 Original Swift/AppKit menu-bar utility for an open-lid MacBook with a physical external display. No dependencies, login items, persistent automatic setting, brightness tricks, or permanent display configuration.
 
+## Source workflow
+
+This project uses Jujutsu (`jj`) with a colocated Git repository. For a fresh
+Git clone, run `jj git init --colocate`, then `jj bookmark track main@origin`.
+Use `jj status` and `jj diff` to review changes. To publish a completed change:
+
+```sh
+jj describe -m 'Describe the change'
+jj bookmark set main -r @
+jj git push --bookmark main
+jj new
+```
+
+Keep generated app bundles and icon previews under the ignored `build/` directory.
+
 ## Build and run
 
 Requires Xcode Command Line Tools. From this project:
