@@ -104,3 +104,7 @@ sizes. The bundled ICNS loads with ten representations, repeated PNG generation
 produces the same SHA-256, plist validation passes, and strict signature verification
 passes (local ad-hoc signature). Icon work did not change `Sources/main.swift`,
 launch the app, or invoke display-control commands.
+
+## License
+
+Display Disconnect is licensed under the [MIT License](LICENSE).
